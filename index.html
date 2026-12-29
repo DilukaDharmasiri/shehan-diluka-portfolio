@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shehan Diluka Dharmasiri | Data Analytics &amp; Business Intelligence Portfolio</title>
+  <meta name="description" content="Portfolio of Shehan Diluka Dharmasiri — Physical Science graduate specializing in Data Analytics, Business Intelligence, Power BI, Quality Assurance, and Operations Management." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141416'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Montserrat,Arial,sans-serif' font-weight='800' font-size='32' fill='%23c98c53'%3ED.%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts matching template aesthetic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Floating Theme Accent Switcher (matches template gear icon) -->
+  <div class="theme-switcher" id="themeSwitcher">
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Customize accent color" aria-expanded="false" title="Accent Color">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="3"></circle>
+        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+      </svg>
+    </button>
+    <div class="theme-panel" aria-label="Accent color presets">
+      <span class="theme-panel-label">Accent</span>
+      <div class="theme-swatches">
+        <button class="swatch active" type="button" data-accent="#c98c53" data-accent-hover="#daa068" data-accent-rgb="201, 140, 83" style="--sw: #c98c53;" aria-label="Warm Amber"></button>
+        <button class="swatch" type="button" data-accent="#d49b63" data-accent-hover="#e2ae79" data-accent-rgb="212, 155, 99" style="--sw: #d49b63;" aria-label="Copper Gold"></button>
+        <button class="swatch" type="button" data-accent="#5b9bd5" data-accent-hover="#72aee4" data-accent-rgb="91, 155, 213" style="--sw: #5b9bd5;" aria-label="Analytics Blue"></button>
+        <button class="swatch" type="button" data-accent="#4cae8a" data-accent-hover="#62c39f" data-accent-rgb="76, 174, 138" style="--sw: #4cae8a;" aria-label="Emerald"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Shehan Diluka Home">Diluka<span>.</span></a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#resume" class="nav-link">Resume</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#activities" class="nav-link">Activities</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="hero-portrait-wrap" aria-hidden="true">
+        <div class="hero-portrait-glow"></div>
+        <img src="assets/images/hero-portrait.png" alt="Shehan Diluka Dharmasiri portrait" class="hero-portrait" />
+      </div>
+      <div class="hero-bottom-fade" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="hero-greeting">Hello, My Name Is</p>
+          <h1 class="hero-name">
+            Shehan Diluka
+            <span class="hero-surname">Dharmasiri</span>
+          </h1>
+          <div class="hero-role">
+            <span class="accent-line" aria-hidden="true"></span>
+            <p>Data Analytics &bull; Business Intelligence &bull; Quality Assurance &bull; Operations Management</p>
+          </div>
+          <p class="hero-tagline">Turning data into meaningful business insights.</p>
+          <div class="hero-actions">
+            <a href="#about" class="btn btn-primary">KNOW MORE</a>
+            <a href="assets/cv/Shehan-Diluka-Dharmasiri-CV.pdf" download="Shehan_Diluka_Dharmasiri_CV.pdf" class="btn btn-outline">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              DOWNLOAD CV
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-dark" id="about">
+      <div class="container about-grid">
+        <div class="about-image-col reveal">
+          <div class="portrait-frame">
+            <div class="portrait-backdrop" aria-hidden="true"></div>
+            <img src="assets/images/about-portrait.png" alt="Shehan Diluka Dharmasiri holding graduation gown" class="about-portrait" />
+            <div class="portrait-vignette" aria-hidden="true"></div>
+            <div class="portrait-badge">
+              <span class="badge-dot"></span>
+              B.Sc. Physical Science &bull; SEUSL
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content-col reveal">
+          <div class="section-eyebrow">
+            <span class="accent-line" aria-hidden="true"></span>
+            <span>ABOUT ME</span>
+          </div>
+          <h2 class="section-title">Who Am I</h2>
+
+          <p class="about-lead">
+            Physical Science graduate specializing in Applied Statistics, Computer Science, and Mathematics, with practical experience in the apparel manufacturing industry through a completed internship at <strong>MAS Bodywear &ndash; Slimtex Division</strong>.
+          </p>
+          <p class="about-body">
+            Experienced in KPI monitoring, data analysis, performance reporting, and developing Power BI dashboards to support operational monitoring and management decision-making. Gained practical exposure to production operations, cross-functional coordination, and digitalization initiatives within a manufacturing environment. Possesses strong analytical, problem-solving, and teamwork skills, with an interest in production planning and operations management.
+          </p>
+
+          <!-- Skills Box with Template Star Ratings -->
+          <div class="skills-rating-box" aria-label="Core technical proficiency">
+            <div class="skill-rating-item">
+              <span class="skill-name">Power BI</span>
+              <span class="skill-stars" aria-label="5 out of 5">
+                <i class="star filled"></i><i class="star filled"></i><i class="star filled"></i><i class="star filled"></i><i class="star filled"></i>
+              </span>
+            </div>
+            <div class="skill-rating-item">
+              <span class="skill-name">Power Query</span>
+              <span class="skill-stars" aria-label="4 out of 5">
+                <i class="star filled"></i><i class="star filled"></i><i class="star filled"></i><i class="star filled"></i><i class="star"></i>
+              </span>
+            </div>
+            <div class="skill-rating-item">
+              <span class="skill-name">Minitab</span>
+              <span class="skill-stars" aria-label="4 out of 5">
+                <i class="star filled"></i><i class="star filled"></i><i class="star filled"></i><i class="star filled"></i><i class="star"></i>
+              </span>
+            </div>
+
+            <div class="skill-rating-item">
+              <span class="skill-name">Microsoft Excel</span>
+              <span class="skill-stars" aria-label="5 out of 5">
+                <i class="star filled"></i><i class="star filled"></i><i class="star filled"></i><i class="star filled"></i><i class="star filled"></i>
+              </span>
+            </div>
+            <div class="skill-rating-item">
+              <span class="skill-name">DAX</span>
+              <span class="skill-stars" aria-label="4 out of 5">
+                <i class="star filled"></i><i class="star filled"></i><i class="star filled"></i><i class="star filled"></i><i class="star"></i>
+              </span>
+            </div>
+            <div class="skill-rating-item">
+              <span class="skill-name">SPSS</span>
+              <span class="skill-stars" aria-label="4 out of 5">
+                <i class="star filled"></i><i class="star filled"></i><i class="star filled"></i><i class="star filled"></i><i class="star"></i>
+              </span>
+            </div>
+
+            <div class="skill-rating-item">
+              <span class="skill-name">KPI Reporting</span>
+              <span class="skill-stars" aria-label="5 out of 5">
+                <i class="star filled"></i><i class="star filled"></i><i class="star filled"></i><i class="star filled"></i><i class="star filled"></i>
+              </span>
+            </div>
+            <div class="skill-rating-item">
+              <span class="skill-name">Data Modelling</span>
+              <span class="skill-stars" aria-label="4 out of 5">
+                <i class="star filled"></i><i class="star filled"></i><i class="star filled"></i><i class="star filled"></i><i class="star"></i>
+              </span>
+            </div>
+            <div class="skill-rating-item">
+              <span class="skill-name">Data Visualization</span>
+              <span class="skill-stars" aria-label="5 out of 5">
+                <i class="star filled"></i><i class="star filled"></i><i class="star filled"></i><i class="star filled"></i><i class="star filled"></i>
+              </span>
+            </div>
+          </div>
+
+          <div class="about-cta-row">
+            <a href="assets/cv/Shehan-Diluka-Dharmasiri-CV.pdf" download="Shehan_Diluka_Dharmasiri_CV.pdf" class="btn btn-primary">DOWNLOAD CV</a>
+            <a href="assets/cv/Shehan-Diluka-Dharmasiri-CV.pdf" target="_blank" rel="noopener noreferrer" class="text-link">Preview PDF &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section section-mid" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">
+            <span class="accent-line" aria-hidden="true"></span>
+            <span>MY SERVICES</span>
+          </div>
+          <h2 class="section-title">What Can I Do</h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="14" rx="2"></rect>
+                <path d="M8 21h8M12 17v4"></path>
+                <path d="M7 12l3-3 3 2 4-4"></path>
+              </svg>
+            </div>
+            <h3>BI Dashboards</h3>
+            <p>Centralized Power BI dashboards with interactive navigation that turn raw operational data into clear executive views.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19h16"></path>
+                <path d="M7 15V9"></path>
+                <path d="M12 15V5"></path>
+                <path d="M17 15v-4"></path>
+              </svg>
+            </div>
+            <h3>KPI Monitoring</h3>
+            <p>Tracking production performance, AQL, Inline and Endline FTT, Pre-Final summaries, and daily departmental targets.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M12 3v9l6 3"></path>
+              </svg>
+            </div>
+            <h3>Statistical Analysis</h3>
+            <p>Applying statistics and operational analytics using Excel, Minitab, and SPSS to uncover trends and improvement areas.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="8" ry="3"></ellipse>
+                <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"></path>
+                <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"></path>
+              </svg>
+            </div>
+            <h3>Data Modelling</h3>
+            <p>Structuring clean relational models, automated Power Query transformations, and DAX measures for reliable reporting.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 11l3 3L22 4"></path>
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+              </svg>
+            </div>
+            <h3>Quality &amp; Audits</h3>
+            <p>Cross-functional coordination supporting audit preparation, documentation, follow-up tracking, and process quality.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="7" y="2" width="10" height="20" rx="2"></rect>
+                <path d="M11 18h2"></path>
+                <path d="M10 8h4M10 11h4"></path>
+              </svg>
+            </div>
+            <h3>Digitalization Support</h3>
+            <p>Maintaining shop-floor digital platforms, Quality Tab tools, and reporting workflows to boost data accessibility.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section class="section section-dark" id="resume">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">
+            <span class="accent-line" aria-hidden="true"></span>
+            <span>MY RESUME</span>
+          </div>
+          <h2 class="section-title">Experience &amp; Education</h2>
+        </div>
+
+        <div class="resume-grid">
+          <!-- Work Experience Column -->
+          <div class="resume-col reveal">
+            <h3 class="resume-col-title">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="7" width="20" height="14" rx="2"></rect>
+                <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+              </svg>
+              Work Experience
+            </h3>
+
+            <div class="timeline">
+              <article class="timeline-card">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-meta">
+                  <span class="timeline-date">March 2026 &ndash; December 2026</span>
+                  <span class="timeline-pill">Internship</span>
+                </div>
+                <h4>Quality Assurance Intern</h4>
+                <p class="timeline-org">MAS Bodywear &ndash; Slimtex Division</p>
+                <ul class="timeline-list">
+                  <li>Contributed to departmental reporting, KPI monitoring, and data analysis to support performance tracking and management decision-making.</li>
+                  <li>Developed and maintained Power BI dashboards within the Quality Assurance Department to improve reporting, data accessibility, and performance monitoring.</li>
+                  <li>Collaborated with Production and other departments through production-related observation activities.</li>
+                  <li>Supported the identification of operational improvement opportunities.</li>
+                  <li>Participated in cross-functional coordination activities to support audit preparation, documentation, and follow-up of identified findings.</li>
+                  <li>Supported digitalization initiatives by maintaining digital platforms, including the Quality Tab and shop-floor applications.</li>
+                  <li>Gained practical exposure to apparel manufacturing processes, production operations, product quality requirements, and departmental coordination.</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <!-- Education Column -->
+          <div class="resume-col reveal">
+            <h3 class="resume-col-title">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10L12 5 2 10l10 5 10-5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+              Education
+            </h3>
+
+            <div class="timeline">
+              <article class="timeline-card">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-meta">
+                  <span class="timeline-date">2021 &ndash; 2025</span>
+                  <span class="timeline-pill">Degree</span>
+                </div>
+                <h4>B.Sc. in Physical Science</h4>
+                <p class="timeline-org">South Eastern University of Sri Lanka</p>
+                <p class="timeline-sub">Specializations</p>
+                <div class="tag-list">
+                  <span class="tag">Applied Statistics</span>
+                  <span class="tag">Mathematics</span>
+                  <span class="tag">Computer Science</span>
+                </div>
+              </article>
+
+              <article class="timeline-card">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-meta">
+                  <span class="timeline-date">2019</span>
+                  <span class="timeline-pill">G.C.E. A/L</span>
+                </div>
+                <h4>G.C.E. Advanced Level &ndash; Science Stream</h4>
+                <p class="timeline-org">Dharmaraja College, Kandy</p>
+                <div class="result-grid">
+                  <span><strong>Combined Mathematics:</strong> C</span>
+                  <span><strong>Physics:</strong> C</span>
+                  <span><strong>Chemistry:</strong> S</span>
+                </div>
+              </article>
+
+              <article class="timeline-card">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-meta">
+                  <span class="timeline-date">2016</span>
+                  <span class="timeline-pill">G.C.E. O/L</span>
+                </div>
+                <h4>G.C.E. Ordinary Level</h4>
+                <p class="timeline-org">Wariyapola Sri Sumangala College, Kandy</p>
+                <div class="result-grid">
+                  <span><strong>6 As</strong></span>
+                  <span><strong>2 Bs</strong></span>
+                  <span><strong>1 C</strong></span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- Detailed Skills Strip -->
+        <div class="skills-detail-grid reveal">
+          <div class="skill-group-card">
+            <h4>Operations &amp; Reporting</h4>
+            <div class="tag-list">
+              <span class="tag">Production Performance Monitoring</span>
+              <span class="tag">KPI Monitoring &amp; Reporting</span>
+              <span class="tag">Operational Data Analysis</span>
+              <span class="tag">Cross-functional Coordination</span>
+            </div>
+          </div>
+
+          <div class="skill-group-card">
+            <h4>Data Analysis Tools</h4>
+            <div class="tag-list">
+              <span class="tag">Microsoft Power BI</span>
+              <span class="tag">Microsoft Excel</span>
+              <span class="tag">Dashboard Development &amp; Maintenance</span>
+              <span class="tag">Statistical Analysis</span>
+              <span class="tag">Minitab</span>
+              <span class="tag">SPSS</span>
+            </div>
+          </div>
+
+          <div class="skill-group-card">
+            <h4>Additional Analytics Skills</h4>
+            <div class="tag-list">
+              <span class="tag">Power Query</span>
+              <span class="tag">DAX</span>
+              <span class="tag">Data Modelling</span>
+              <span class="tag">Data Visualization</span>
+            </div>
+          </div>
+
+          <div class="skill-group-card">
+            <h4>Soft Skills</h4>
+            <div class="tag-list">
+              <span class="tag">Analytical Thinking</span>
+              <span class="tag">Problem Solving</span>
+              <span class="tag">Attention to Detail</span>
+              <span class="tag">Teamwork &amp; Collaboration</span>
+              <span class="tag">Communication &amp; Coordination</span>
+              <span class="tag">Continuous Learning</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-mid" id="projects">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <div class="section-eyebrow">
+              <span class="accent-line" aria-hidden="true"></span>
+              <span>PORTFOLIO</span>
+            </div>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">Real-world Power BI dashboards developed for manufacturing quality operations and global analytics concepts. Click any screenshot to inspect in full resolution.</p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects">
+            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" type="button" data-filter="mas" role="tab" aria-selected="false">MAS Bodywear</button>
+            <button class="filter-btn" type="button" data-filter="concept" role="tab" aria-selected="false">Concept</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Featured Project 01 (Full-width Hero Card) -->
+          <article class="project-card project-featured reveal" data-category="mas" data-project-index="0">
+            <div class="project-media" role="button" tabindex="0" aria-label="View QA Master Dashboard full screenshot">
+              <img src="assets/images/project-qa-master.jpeg" alt="QA Master Dashboard built in Power BI showing Pre-Final Summary, Inline FTT, AQL FTT, Endline FTT, QA Executive Daily Engagement, TTAS Engagement, and Seam Quality Hit Rate" loading="lazy" />
+              <div class="project-overlay">
+                <span class="overlay-btn">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  Inspect Full Dashboard
+                </span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-num-pill">01</span>
+                <span class="project-badge">MAS Bodywear &ndash; Slimtex Division</span>
+                <span class="project-dept">Quality Assurance Department</span>
+              </div>
+              <h3>QA Master Dashboard <span>| Power BI</span></h3>
+              <p class="project-desc">
+                Developed a centralized QA dashboard integrating key quality performance indicators, including AQL, Inline and Endline FTT, Pre-Final quality summaries, and executive audit engagement metrics.
+              </p>
+
+              <p class="project-list-title">Key Contributions</p>
+              <ul class="project-list">
+                <li>Created interactive navigation connecting multiple QA reports and analytical views within a centralized reporting platform.</li>
+                <li>Integrated quality performance indicators into a consolidated dashboard.</li>
+                <li>Transformed quality-related data into visual insights.</li>
+                <li>Supported quality monitoring, performance evaluation, and management decision-making.</li>
+              </ul>
+
+              <div class="project-footer">
+                <div class="tag-list">
+                  <span class="tag tag-accent">Microsoft Power BI</span>
+                  <span class="tag">Data Visualization</span>
+                  <span class="tag">KPI Monitoring</span>
+                  <span class="tag">Quality Reporting</span>
+                </div>
+                <button class="btn-link open-lightbox" type="button" data-project-index="0">View Preview &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article class="project-card reveal" data-category="mas" data-project-index="1">
+            <div class="project-media" role="button" tabindex="0" aria-label="View Sample Management Dashboard full screenshot">
+              <img src="assets/images/project-sample-mgmt.jpeg" alt="Sample Management Dashboard built in Power BI showing Pending, Sent, Total counts, Hit Rate percentage gauge, customer and style filters, and tracking table" loading="lazy" />
+              <div class="project-overlay">
+                <span class="overlay-btn">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  Inspect Full Dashboard
+                </span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-num-pill">02</span>
+                <span class="project-badge">MAS Bodywear &ndash; Slimtex Division</span>
+                <span class="project-dept">Quality Assurance Department</span>
+              </div>
+              <h3>Sample Management Dashboard <span>| Power BI</span></h3>
+              <p class="project-desc">
+                Developed a Power BI dashboard to support sample management activities and improve information accessibility.
+              </p>
+
+              <p class="project-list-title">Key Contributions</p>
+              <ul class="project-list">
+                <li>Organized sample-related information through interactive visual reporting.</li>
+                <li>Presented sample management information in a clear dashboard format.</li>
+                <li>Supported more efficient monitoring and reporting of sample management activities.</li>
+              </ul>
+
+              <div class="project-footer">
+                <div class="tag-list">
+                  <span class="tag tag-accent">Microsoft Power BI</span>
+                  <span class="tag">Interactive Reporting</span>
+                  <span class="tag">Data Visualization</span>
+                </div>
+                <button class="btn-link open-lightbox" type="button" data-project-index="1">View Preview &rarr;</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
+          <article class="project-card reveal" data-category="concept" data-project-index="2">
+            <div class="project-media" role="button" tabindex="0" aria-label="View Global Sales Performance Dashboard full screenshot">
+              <img src="assets/images/project-global-sales.png" alt="Global Sales Performance Overview Power BI concept dashboard showing Revenue, Profit, Units Sold, regional map, annual growth trend, and Online vs Offline channel split" loading="lazy" />
+              <div class="project-overlay">
+                <span class="overlay-btn">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  Inspect Full Dashboard
+                </span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-num-pill">03</span>
+                <span class="project-badge project-badge-alt">Power BI Concept</span>
+                <span class="project-dept">Analytics Portfolio</span>
+              </div>
+              <h3>Global Sales Performance Dashboard <span>| Power BI</span></h3>
+              <p class="project-desc">
+                A Power BI dashboard concept for analyzing global sales performance across multiple years, products, regions, and sales channels.
+              </p>
+
+              <p class="project-list-title">Key Features</p>
+              <ul class="project-list project-list-two-col">
+                <li>Sales KPI monitoring</li>
+                <li>Year-over-year comparisons</li>
+                <li>Regional sales analysis</li>
+                <li>Product performance analysis</li>
+                <li>Online and offline comparisons</li>
+                <li>Interactive filtering</li>
+              </ul>
+
+              <div class="project-footer">
+                <div class="tag-list">
+                  <span class="tag tag-accent">Microsoft Power BI</span>
+                  <span class="tag">DAX</span>
+                  <span class="tag">Data Modelling</span>
+                  <span class="tag">Data Visualization</span>
+                </div>
+                <button class="btn-link open-lightbox" type="button" data-project-index="2">View Preview &rarr;</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Extracurricular Activities & Career Interests -->
+    <section class="section section-dark" id="activities">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">
+            <span class="accent-line" aria-hidden="true"></span>
+            <span>LEADERSHIP &amp; INTERESTS</span>
+          </div>
+          <h2 class="section-title">Extracurricular Activities</h2>
+        </div>
+
+        <div class="activities-grid">
+          <article class="activity-card reveal">
+            <div class="activity-top">
+              <div class="activity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                  <path d="M2 2l7.586 7.586"></path>
+                  <circle cx="11" cy="11" r="2"></circle>
+                </svg>
+              </div>
+              <span class="timeline-date">2021 &ndash; 2025</span>
+            </div>
+            <h3>Graphic Designer | Official Media Unit</h3>
+            <p class="timeline-org">Faculty of Applied Sciences &bull; South Eastern University of Sri Lanka</p>
+            <ul class="timeline-list">
+              <li>Designed and formatted the official faculty newsletter in collaboration with lecturers and academic staff.</li>
+              <li>Created promotional materials and digital content for faculty events and academic initiatives.</li>
+              <li>Maintained consistent visual branding across official media platforms.</li>
+            </ul>
+          </article>
+
+          <article class="activity-card reveal">
+            <div class="activity-top">
+              <div class="activity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <span class="timeline-date">2021 &ndash; 2025</span>
+            </div>
+            <h3>Member | Computer Science Society</h3>
+            <p class="timeline-org">Faculty of Applied Sciences &bull; South Eastern University of Sri Lanka</p>
+            <ul class="timeline-list">
+              <li>Collaborated with students and faculty members to organize departmental events and student programs.</li>
+              <li>Contributed to event coordination through effective teamwork and communication.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="interests-band reveal">
+          <div class="interests-label">
+            <span class="accent-line" aria-hidden="true"></span>
+            <span>Career Interests</span>
+          </div>
+          <div class="tag-list interests-tags">
+            <span class="tag tag-interest">Data Analytics</span>
+            <span class="tag tag-interest">Business Intelligence</span>
+            <span class="tag tag-interest">Power BI Development</span>
+            <span class="tag tag-interest">Production Planning</span>
+            <span class="tag tag-interest">Operations Management</span>
+            <span class="tag tag-interest">Quality Assurance</span>
+            <span class="tag tag-interest">Process Improvement</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">
+            <span class="accent-line" aria-hidden="true"></span>
+            <span>CONTACT ME</span>
+          </div>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Open to opportunities in Data Analytics, Business Intelligence, Production Planning, Operations Management, and Quality Assurance.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="M22 6l-10 7L2 6"></path>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">Email</span>
+                <a href="mailto:shehandharmasiri660@gmail.com">shehandharmasiri660@gmail.com</a>
+              </div>
+              <button class="copy-btn" type="button" data-copy="shehandharmasiri660@gmail.com" aria-label="Copy email address" title="Copy email">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+              </button>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">Phone</span>
+                <a href="tel:+94763855378">+94 76 385 5378</a>
+              </div>
+              <button class="copy-btn" type="button" data-copy="+94 76 385 5378" aria-label="Copy phone number" title="Copy phone">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+              </button>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/diluka-dharmasiri" target="_blank" rel="noopener noreferrer">linkedin.com/in/diluka-dharmasiri</a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">Location</span>
+                <span>46/7, Elotuwa, Uduwa, Kandy, Sri Lanka</span>
+              </div>
+            </div>
+
+            <a href="assets/cv/Shehan-Diluka-Dharmasiri-CV.pdf" download="Shehan_Diluka_Dharmasiri_CV.pdf" class="btn btn-primary contact-cv-btn">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              DOWNLOAD FULL CV (PDF)
+            </a>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="senderName">Your Name</label>
+                <input type="text" id="senderName" name="name" placeholder="Enter your name" required />
+              </div>
+              <div class="form-group">
+                <label for="senderEmail">Your Email</label>
+                <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="senderSubject">Subject</label>
+              <input type="text" id="senderSubject" name="subject" placeholder="Opportunity / Inquiry" required />
+            </div>
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit">SEND MESSAGE</button>
+            <p class="form-note">Opens your default email client pre-addressed to shehandharmasiri660@gmail.com.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand">Diluka<span>.</span></a>
+        <p>Turning data into meaningful business insights.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#resume">Resume</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <p class="footer-copy">&copy; 2026 Shehan Diluka Dharmasiri. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="scroll-top" id="scrollTop" type="button" aria-label="Scroll back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Lightbox Modal for Project Screenshots -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog">
+      <button class="lightbox-close" type="button" data-close-lightbox aria-label="Close preview">&times;</button>
+
+      <div class="lightbox-stage">
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous project">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+        <img src="" alt="" id="lightboxImg" />
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="Next project">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+      </div>
+
+      <div class="lightbox-info">
+        <div class="lightbox-meta-row">
+          <span class="project-badge" id="lightboxBadge"></span>
+          <span class="lightbox-counter" id="lightboxCounter"></span>
+        </div>
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDesc"></p>
+        <div class="tag-list" id="lightboxTools"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
